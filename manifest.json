@@ -1,0 +1,27 @@
+{
+  "name": "Catatan Ternak Smart Farm",
+  "short_name": "Smart Farm",
+  "description": "Aplikasi pengelolaan peternakan sapi perah offline dengan data sapi 01-30, IB berkali-kali, HPL otomatis 283 hari, stok pakan, susu pagi-sore, keuangan, pengingat, dan backup data.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6FBF7",
+  "theme_color": "#13783E",
+  "lang": "id",
+  "categories": ["productivity", "business", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

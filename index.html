@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#13783E" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="description" content="Aplikasi PWA pengelolaan peternakan sapi perah offline: data sapi 01-30, IB, HPL 283 hari, stok pakan, susu pagi-sore, keuangan, dan backup." />
+  <title>Catatan Ternak Smart Farm</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header id="sub-header" class="sub-header hidden"></header>
+
+    <main id="main-content" class="main-content" aria-live="polite"></main>
+
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Navigasi Utama">
+      <button type="button" class="nav-item active" data-tab="beranda">
+        <span class="nav-icon" aria-hidden="true">🏠</span>
+        <span class="nav-label">Beranda</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="sapi">
+        <span class="nav-icon" aria-hidden="true">🐄</span>
+        <span class="nav-label">Sapi</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="pakan">
+        <span class="nav-icon" aria-hidden="true">🌾</span>
+        <span class="nav-label">Pakan</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="susu">
+        <span class="nav-icon" aria-hidden="true">🥛</span>
+        <span class="nav-label">Susu</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="keuangan">
+        <span class="nav-icon" aria-hidden="true">💰</span>
+        <span class="nav-label">Kas</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
