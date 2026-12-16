@@ -1,0 +1,6 @@
+{
+  "name": "Catatan Ternak Smart Farm",
+  "description": "Aplikasi lokal pengelolaan peternakan sapi perah: data sapi 01-30, catatan IB berkali-kali, HPL otomatis 283 hari, stok pakan, produksi susu pagi-sore, keuangan, pengingat otomatis, dan backup data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
